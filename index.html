@@ -1,130 +1,140 @@
+
+Index
+ · HTML
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AAGAAZ 2026 – Invitation</title>
-<style>html,body{margin:0;min-height:100%;background:#12041f}body{padding:8px 6px}</style>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f3cd66;--gold2:#a87a22;--ink:#f8eed8;--deep:#14041f;--plum:#3a0d58;--velvet:#5c1283}
+*{box-sizing:border-box;overflow-wrap:anywhere}
+html,body{margin:0;min-height:100%;background:var(--deep)}
+body{padding:10px 6px;font-family:'Cormorant Garamond',Georgia,serif;color:var(--ink)}
+#agz{position:relative;overflow:hidden;max-width:620px;margin:0 auto;text-align:center;font-size:18px;line-height:1.5;
+  background:radial-gradient(circle at 15% 20%,rgba(243,205,102,.3) 0 1px,transparent 2px) 0 0/34px 34px,
+  radial-gradient(circle at 60% 70%,rgba(243,205,102,.2) 0 1px,transparent 2px) 0 0/51px 51px,
+  conic-gradient(from 180deg at 50% -10%,transparent 160deg,rgba(243,205,102,.12) 175deg,transparent 190deg),
+  radial-gradient(ellipse at 50% 0%,#7a2aa6 0%,var(--plum) 45%,var(--deep) 100%);
+  border-radius:4px;box-shadow:0 0 0 1px var(--gold2),0 0 40px rgba(122,42,166,.5)}
+.lights{height:14px;background:radial-gradient(circle,#ffe7a0 0 3px,rgba(243,205,102,.35) 4px,transparent 6px) 0 50%/22px 14px repeat-x;animation:tw 1.6s steps(2) infinite}
+@keyframes tw{50%{background-position:11px 50%}}
+.inner{position:relative;z-index:1;padding:26px 7% 20px}
+[hidden]{display:none!important}
+.frame{position:relative;border:1.5px solid var(--gold);outline:1px solid var(--gold2);outline-offset:5px;padding:30px 7% 24px;margin:6px}
+.frame::before,.frame::after{content:"❦";position:absolute;color:var(--gold);font-size:22px;top:-16px;left:50%;transform:translateX(-50%);background:var(--plum);padding:0 8px}
+.frame::after{content:"✦";top:auto;bottom:-16px;font-size:16px;background:#2a0942}
+.top{font-family:Cinzel,serif;letter-spacing:.22em;font-size:12px;color:var(--gold);margin:0 0 6px;text-transform:uppercase}
+.title{font-family:'Cinzel Decorative',Cinzel,serif;font-weight:900;font-size:clamp(36px,11vw,76px);line-height:1;margin:4px 0 0;
+  background:linear-gradient(180deg,#fff6d2,var(--gold) 50%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 12px rgba(243,205,102,.45))}
+.year{display:flex;align-items:center;gap:12px;justify-content:center;font-family:Cinzel,serif;font-weight:700;font-size:26px;color:var(--gold);margin:2px 0 12px;letter-spacing:.3em}
+.year::before,.year::after{content:"";height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--gold))}
+.year::after{transform:scaleX(-1)}
+.cart{margin:0 auto 18px;padding:12px 16px 10px;max-width:420px;border-radius:60px;border:1px solid var(--gold2);background:rgba(20,4,31,.55)}
+.cart small{font-family:Cinzel,serif;font-size:11px;letter-spacing:.2em;color:var(--gold)}
+.guest{font-family:'Great Vibes',cursive;font-size:clamp(34px,9vw,48px);line-height:1.1;color:#fff;margin:2px 0;text-shadow:0 0 16px rgba(243,205,102,.7)}
+.desig{font-style:italic;color:var(--gold);margin:0}
+.ribbon{display:inline-block;margin:6px 0;padding:7px 24px;font-family:Cinzel,serif;font-weight:700;font-size:14px;color:var(--deep);
+  background:linear-gradient(180deg,#ffeaa6,var(--gold) 50%,var(--gold2));clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%)}
+.sub{font-family:Cinzel,serif;letter-spacing:.14em;font-size:13px;color:var(--gold);margin:8px 0 10px}
+.quote{font-family:'Great Vibes',cursive;font-size:30px;color:var(--gold);margin:4px 0 8px}
+.msg{margin:0 0 20px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.tile{padding:10px 6px;border-top:2px solid var(--gold);background:linear-gradient(180deg,rgba(243,205,102,.12),transparent)}
+.tile b{display:block;font-family:Cinzel,serif;font-size:11px;letter-spacing:.18em;color:var(--gold)}
+.tile span{font-size:16px}
+.count{display:flex;justify-content:center;gap:10px;margin:0 0 20px}
+.count div{min-width:62px;padding:6px 4px;border:1px solid var(--gold2);border-radius:8px;background:rgba(20,4,31,.6)}
+.count strong{display:block;font-family:Cinzel,serif;font-size:24px;color:var(--gold);line-height:1.1}
+.count small{font-size:12px;letter-spacing:.1em}
+.band{font-family:Cinzel,serif;font-size:11px;letter-spacing:.14em;color:var(--gold);margin:0 0 8px}
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:16px}
+.guides p{margin:0}.guides b{color:#fff}
+.solicit{font-style:italic;font-weight:600;font-size:21px;color:var(--gold);margin:18px 0 4px}
+.foot{letter-spacing:.12em;font-size:15px;margin:12px 0 0}
+label{display:block;text-align:left;font-family:Cinzel,serif;font-size:12px;letter-spacing:.1em;color:var(--gold);margin:14px 0 6px}
+input,select{width:100%;padding:12px 14px;font:inherit;color:var(--ink);background:rgba(20,4,31,.75);border:1px solid var(--gold2);border-radius:6px}
+select option{background:var(--deep)}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.err{color:#ffb3b3;min-height:1.4em;margin:8px 0 0;font-size:15px}
+.btn{margin-top:8px;padding:13px 30px;border:0;border-radius:40px;cursor:pointer;font-family:Cinzel,serif;font-weight:700;font-size:15px;color:var(--deep);
+  background:linear-gradient(180deg,#ffeaa6,var(--gold) 50%,var(--gold2));box-shadow:0 0 18px rgba(243,205,102,.4)}
+.link{background:none;border:0;color:var(--gold);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;margin-top:10px}
+.music{position:absolute;top:4px;right:6px;z-index:3;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:17px;background:rgba(20,4,31,.8);border:1.5px solid var(--gold);color:var(--gold)}
+.credit{position:relative;z-index:1;font-size:11px;letter-spacing:.08em;color:rgba(248,238,216,.6);margin:0;padding:4px 0 12px}
+.curtain{position:absolute;top:0;bottom:0;width:51%;z-index:4;pointer-events:none;
+  background:linear-gradient(180deg,transparent 92%,var(--gold2) 92% 94%,transparent 94%),repeating-linear-gradient(90deg,#3d0a5c 0 16px,var(--velvet) 28px,#3d0a5c 42px);
+  transition:transform 1s ease-in-out}
+.cl{left:0;transform:translateX(-92%)}.cr{right:0;transform:translateX(92%)}
+#agz.closed .cl,#agz.closed .cr{transform:translateX(0)}
+@media (max-width:520px){#agz{font-size:16.5px}.inner{padding:20px 3% 16px}.frame{padding:26px 5% 22px}
+  .tiles{grid-template-columns:1fr}.guides{grid-template-columns:1fr}.ribbon{font-size:12px;padding:7px 16px}.quote{font-size:26px}.solicit{font-size:18px}}
+@media (prefers-reduced-motion:reduce){.curtain{transition:none}.lights{animation:none}}
+</style>
 </head>
 <body>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&display=swap" rel="stylesheet">
-
 <div id="agz">
-  <div class="agz-curtain agz-l"></div>
-  <div class="agz-curtain agz-r"></div>
-
-  <!-- STEP 1: ask name and designation -->
-  <section id="agz-form" class="agz-inner">
-    <p class="agz-top">A warm invitation awaits you</p>
-    <h1 class="agz-title">AAGAAZ</h1>
-    <p class="agz-year">2026</p>
-    <p class="agz-sub">Please tell us who you are</p>
-    <label for="agz-name">Your name</label>
-    <input id="agz-name" type="text" placeholder="e.g. Riya Verma" autocomplete="name">
-    <label for="agz-role">Your designation</label>
-    <select id="agz-role">
+  <div class="curtain cl"></div><div class="curtain cr"></div>
+  <div class="lights"></div>
+ 
+  <section id="form" class="inner">
+    <p class="top">A warm invitation awaits you</p>
+    <h1 class="title">AAGAAZ</h1>
+    <p class="year">2026</p>
+    <p class="sub">Please tell us who you are</p>
+    <label for="name">Your name</label>
+    <input id="name" type="text" placeholder="e.g. Riya Verma" autocomplete="name">
+    <label for="role">Your designation</label>
+    <select id="role">
       <option value="">Select one</option>
       <option value="junior">Fresher (Junior)</option>
       <option value="senior">Senior</option>
       <option value="faculty">Faculty member</option>
       <option value="guest">Guest</option>
     </select>
-    <p id="agz-err" class="agz-err" role="alert"></p>
-    <button id="agz-open" class="agz-btn">Open my invitation</button>
+    <p id="err" class="err" role="alert"></p>
+    <button id="open" class="btn">Open my invitation</button>
   </section>
-
-  <!-- STEP 2: personalised poster -->
-  <section id="agz-card" class="agz-inner" hidden>
-    <button id="agz-music" class="agz-music" aria-label="Mute music">🔊</button>
-    <p class="agz-top">A warm invitation for</p>
-    <p id="agz-guest" class="agz-guest"></p>
-    <p id="agz-desig" class="agz-desig"></p>
-    <h1 class="agz-title">AAGAAZ</h1>
-    <p class="agz-year">2026</p>
-    <div class="agz-ribbon">Department of Pharmacy</div>
-    <p class="agz-sub">Fresher’s &amp; Farewell Party</p>
-    <p class="agz-quote">“Ek nayi shuruaat, yaadon ke naam.”</p>
-    <p id="agz-msg" class="agz-msg"></p>
-    <div class="agz-boxes">
-      <div class="agz-box"><h3>📅 Date</h3><p>11 December 2026<br>9:00 AM onwards</p></div>
-      <div class="agz-box"><h3>📍 Venue</h3><p>Auditorium, GSVM Medical College, Kanpur</p></div>
+ 
+  <section id="card" class="inner" hidden>
+    <button id="music" class="music" aria-label="Mute music">🔊</button>
+    <div class="frame">
+      <p class="top">Department of Pharmacy presents</p>
+      <h1 class="title">AAGAAZ</h1>
+      <p class="year">2026</p>
+      <div class="cart"><small>SPECIALLY FOR</small><p id="guest" class="guest"></p><p id="desig" class="desig"></p></div>
+      <div class="ribbon">Fresher’s &amp; Farewell Party</div>
+      <p class="quote">“Ek nayi shuruaat, yaadon ke naam.”</p>
+      <p id="msg" class="msg"></p>
+      <div class="tiles">
+        <div class="tile"><b>DATE</b><span>11 December 2026</span></div>
+        <div class="tile"><b>TIME</b><span>9:00 AM onwards</span></div>
+        <div class="tile"><b>VENUE</b><span>Auditorium, GSVM Medical College, Kanpur</span></div>
+      </div>
+      <div id="count" class="count" aria-label="Countdown to the event"></div>
+      <p class="band">✦ WITH THE GUIDANCE AND ENCOURAGEMENT OF ✦</p>
+      <div class="guides">
+        <p>Respected HOD<br><b>Prof. Dr. Ajay Kumar Sharma</b></p>
+        <p>Respected Principal<br><b>Dr. Sanjay Kala</b></p>
+      </div>
+      <p class="solicit">Your gracious presence is solicitated</p>
+      <div class="ribbon">Your presence will make AAGAAZ complete!</div>
+      <p class="foot">One campus · Countless memories</p>
     </div>
-    <p class="agz-band">With the guidance and encouragement of</p>
-    <div class="agz-guides">
-      <p>Respected HOD<br><b>Prof. Dr. Ajay Kumar Sharma</b></p>
-      <p>Respected Principal<br><b>Dr. Sanjay Kala</b></p>
-    </div>
-    <p class="agz-solicit">Your gracious presence is solicitated</p>
-    <div class="agz-ribbon">Your presence will make AAGAAZ complete!</div>
-    <p class="agz-foot">One campus, countless memories</p>
-    <button id="agz-edit" class="agz-link">Change name</button>
+    <button id="edit" class="link">Change name</button>
   </section>
+ 
+  <p class="credit">Design by Samarjeet Singh Yadav</p>
 </div>
-
-<style>
-#agz{--gold:#f2c95c;--gold2:#b8862b;--ink:#f7ecd4;--deep:#1a0630;--plum:#3b0f5c;
-  position:relative;overflow:hidden;max-width:640px;margin:0 auto;border-radius:6px;
-  border:2px solid var(--gold2);color:var(--ink);text-align:center;
-  font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.5;
-  background:radial-gradient(circle at 20% 30%,rgba(242,201,92,.25) 0 1px,transparent 2px) 0 0/38px 38px,
-             radial-gradient(circle at 70% 60%,rgba(242,201,92,.18) 0 1px,transparent 2px) 0 0/53px 53px,
-             radial-gradient(ellipse at 50% 85%,#6b2a8a 0%,var(--plum) 40%,var(--deep) 100%)}
-#agz *{box-sizing:border-box;overflow-wrap:anywhere}
-#agz{width:100%}
-#agz .agz-inner{position:relative;z-index:1;padding:48px 12% 40px}
-#agz [hidden]{display:none}
-#agz .agz-top{font-family:Cinzel,serif;letter-spacing:.2em;font-size:13px;color:var(--gold);margin:0 0 8px}
-#agz .agz-title{font-family:Cinzel,serif;font-weight:900;font-size:clamp(38px,11vw,84px);line-height:1;margin:6px 0 0;
-  background:linear-gradient(180deg,#fff3c4,var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 0 14px rgba(242,201,92,.45))}
-#agz .agz-year{font-family:Cinzel,serif;font-weight:700;font-size:34px;color:var(--gold);margin:0 0 14px}
-#agz .agz-sub{font-family:Cinzel,serif;letter-spacing:.12em;font-size:14px;color:var(--gold);margin:8px 0 16px}
-#agz .agz-guest{font-family:Cinzel,serif;font-weight:700;font-size:clamp(24px,6vw,34px);color:#fff;margin:0;
-  text-shadow:0 0 18px rgba(242,201,92,.6)}
-#agz .agz-desig{font-style:italic;color:var(--gold);margin:0 0 18px}
-#agz label{display:block;text-align:left;font-family:Cinzel,serif;font-size:13px;letter-spacing:.08em;color:var(--gold);margin:14px 0 6px}
-#agz input,#agz select{width:100%;padding:12px 14px;font:inherit;font-size:18px;color:var(--ink);
-  background:rgba(26,6,48,.75);border:1px solid var(--gold2);border-radius:6px}
-#agz select option{background:var(--deep)}
-#agz input:focus,#agz select:focus,#agz button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-#agz .agz-err{color:#ffb3b3;min-height:1.4em;margin:8px 0 0;font-size:16px}
-#agz .agz-btn{margin-top:10px;padding:13px 30px;border:0;border-radius:40px;cursor:pointer;
-  font-family:Cinzel,serif;font-weight:700;font-size:15px;color:var(--deep);
-  background:linear-gradient(180deg,#ffe9a3,var(--gold) 50%,var(--gold2))}
-#agz .agz-ribbon{display:inline-block;margin:6px 0;padding:8px 26px;font-family:Cinzel,serif;font-weight:700;font-size:15px;
-  color:var(--deep);background:linear-gradient(180deg,#ffe9a3,var(--gold) 50%,var(--gold2));
-  clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
-#agz .agz-quote{font-style:italic;font-size:24px;color:var(--gold);margin:10px 0}
-#agz .agz-msg{margin:0 0 22px}
-#agz .agz-boxes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px}
-#agz .agz-box{border:1.5px solid var(--gold);border-radius:14px;padding:12px;background:rgba(26,6,48,.55)}
-#agz .agz-box h3{font-family:Cinzel,serif;color:var(--gold);font-size:16px;margin:0 0 4px}
-#agz .agz-box p{margin:0;font-size:17px}
-#agz .agz-band{font-family:Cinzel,serif;font-size:12px;letter-spacing:.08em;color:var(--gold);
-  border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2);padding:6px 0;margin:0 0 10px}
-#agz .agz-guides{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:17px}
-#agz .agz-guides p{margin:0}
-#agz .agz-guides p+p{border-left:1px solid var(--gold2)}
-#agz .agz-solicit{font-style:italic;font-weight:600;font-size:23px;color:var(--gold);margin:20px 0 6px}
-#agz .agz-foot{letter-spacing:.1em;margin:14px 0 6px}
-#agz .agz-link{background:none;border:0;color:var(--gold);font:inherit;font-size:15px;text-decoration:underline;cursor:pointer}
-#agz .agz-music{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;cursor:pointer;
-  font-size:18px;background:rgba(26,6,48,.75);border:1.5px solid var(--gold);color:var(--gold)}
-#agz .agz-curtain{position:absolute;top:0;bottom:0;width:51%;z-index:2;pointer-events:none;
-  background:repeating-linear-gradient(90deg,#4a0d6e 0 18px,#8e2fbf 30px,#4a0d6e 44px);
-  box-shadow:inset 0 -40px 40px rgba(0,0,0,.4);transition:transform 1s ease-in-out}
-#agz .agz-l{left:0;transform:translateX(-90%)}
-#agz .agz-r{right:0;transform:translateX(90%)}
-#agz.agz-closed .agz-l,#agz.agz-closed .agz-r{transform:translateX(0)}
-@media (max-width:520px){#agz{font-size:17px}#agz .agz-inner{padding:36px 5% 28px}#agz .agz-year{font-size:28px}#agz .agz-quote{font-size:20px}#agz .agz-solicit{font-size:19px}#agz .agz-ribbon{font-size:13px;padding:7px 18px}#agz .agz-top{letter-spacing:.12em}#agz .agz-boxes,#agz .agz-guides{grid-template-columns:1fr}
-  #agz .agz-guides p+p{border-left:0;border-top:1px solid var(--gold2);padding-top:8px}}
-@media (prefers-reduced-motion:reduce){#agz .agz-curtain{transition:none}}
-</style>
-
+ 
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
-  var root=$('agz'),form=$('agz-form'),card=$('agz-card');
+  var root=$('agz'),form=$('form'),card=$('card');
   var labels={junior:'Fresher',senior:'Senior',faculty:'Faculty member',guest:'Honoured guest'};
   var msgs={
     junior:'Welcome to the family! This evening marks the beginning of your journey with us, and we can’t wait to celebrate it together.',
@@ -132,48 +142,45 @@
     faculty:'Your guidance shaped every step of this journey. Your blessings will make this celebration complete.',
     guest:'It would be our honour to have you with us for an evening of joy, gratitude and unforgettable memories.'
   };
-  /* ===== MUSIC ===== */
-  /* Song hosted on archive.org (plays hidden in the background) */
-  /* music.mp3 must be uploaded to the same GitHub folder as this index.html */
+ 
+  /* ===== MUSIC: music.mp3 sits in the same GitHub folder as this page ===== */
   var SOURCES=['music.mp3','https://archive.org/download/parvati-hanuman-ansh/Parvati%20-%20Hanuman%20Ansh.mp3'];
   var audio=new Audio(),src=0,playing=false;
   audio.loop=true;audio.volume=0.7;audio.preload='auto';audio.src=SOURCES[0];
-  audio.addEventListener('error',function(){
-    src++;if(src<SOURCES.length){audio.src=SOURCES[src];if(playing)audio.play().catch(function(){})}
-  });
-  function startMusic(){
-    playing=true;$('agz-music').textContent='🔊';$('agz-music').setAttribute('aria-label','Mute music');
-    audio.play().catch(function(){});
+  audio.addEventListener('error',function(){src++;if(src<SOURCES.length){audio.src=SOURCES[src];if(playing)audio.play().catch(function(){})}});
+  function startMusic(){playing=true;$('music').textContent='🔊';$('music').setAttribute('aria-label','Mute music');audio.play().catch(function(){})}
+  function stopMusic(){playing=false;$('music').textContent='🔇';$('music').setAttribute('aria-label','Play music');audio.pause()}
+  $('music').addEventListener('click',function(){playing?stopMusic():startMusic()});
+ 
+  /* ===== COUNTDOWN to 11 Dec 2026, 9:00 AM IST ===== */
+  var target=new Date('2026-12-11T09:00:00+05:30').getTime();
+  function tick(){
+    var d=target-Date.now();
+    if(d<=0){$('count').innerHTML='<p class="sub">The celebration is here!</p>';return}
+    var u=[[Math.floor(d/864e5),'DAYS'],[Math.floor(d/36e5)%24,'HOURS'],[Math.floor(d/6e4)%60,'MINS'],[Math.floor(d/1e3)%60,'SECS']];
+    $('count').innerHTML=u.map(function(x){return '<div><strong>'+x[0]+'</strong><small>'+x[1]+'</small></div>'}).join('');
   }
-  function stopMusic(){
-    playing=false;$('agz-music').textContent='🔇';$('agz-music').setAttribute('aria-label','Play music');
-    audio.pause();
-  }
-  $('agz-music').addEventListener('click',function(){playing?stopMusic():startMusic()});
-
+  tick();setInterval(tick,1000);
+ 
   var slow=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function swap(show,hide){
-    root.classList.add('agz-closed');
-    setTimeout(function(){hide.hidden=true;show.hidden=false;
-      root.scrollIntoView({behavior:slow?'auto':'smooth',block:'start'});
-      setTimeout(function(){root.classList.remove('agz-closed')},150);
-    },slow?0:1000);
+    root.classList.add('closed');
+    setTimeout(function(){hide.hidden=true;show.hidden=false;window.scrollTo({top:0,behavior:slow?'auto':'smooth'});
+      setTimeout(function(){root.classList.remove('closed')},150)},slow?0:1000);
   }
-  $('agz-open').addEventListener('click',function(){
-    var name=$('agz-name').value.trim(),role=$('agz-role').value;
-    if(!name){$('agz-err').textContent='Please enter your name.';$('agz-name').focus();return}
-    if(!role){$('agz-err').textContent='Please choose your designation.';$('agz-role').focus();return}
-    $('agz-err').textContent='';
-    $('agz-guest').textContent=name;
-    $('agz-desig').textContent=labels[role];
-    $('agz-msg').textContent=msgs[role];
-    startMusic();
-    swap(card,form);
+  $('open').addEventListener('click',function(){
+    var name=$('name').value.trim(),role=$('role').value;
+    if(!name){$('err').textContent='Please enter your name.';$('name').focus();return}
+    if(!role){$('err').textContent='Please choose your designation.';$('role').focus();return}
+    $('err').textContent='';
+    $('guest').textContent=name;$('desig').textContent=labels[role];$('msg').textContent=msgs[role];
+    startMusic();swap(card,form);
   });
-  $('agz-name').addEventListener('keydown',function(e){if(e.key==='Enter')$('agz-open').click()});
-  $('agz-edit').addEventListener('click',function(){stopMusic();swap(form,card)});
+  $('name').addEventListener('keydown',function(e){if(e.key==='Enter')$('open').click()});
+  $('edit').addEventListener('click',function(){stopMusic();swap(form,card)});
 })();
 </script>
-
 </body>
 </html>
+ 
+Claude finished the response
